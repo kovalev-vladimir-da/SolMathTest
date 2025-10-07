@@ -1,0 +1,132 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "x",
+						"type": "uint256"
+					}
+				],
+				"name": "lnBinary",
+				"outputs": [
+					{
+						"internalType": "int256",
+						"name": "",
+						"type": "int256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "x",
+						"type": "uint256"
+					}
+				],
+				"name": "lnPRB",
+				"outputs": [
+					{
+						"internalType": "int256",
+						"name": "",
+						"type": "int256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "x",
+						"type": "uint256"
+					}
+				],
+				"name": "lnTaylorNormalized",
+				"outputs": [
+					{
+						"internalType": "int256",
+						"name": "",
+						"type": "int256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "x",
+						"type": "uint256"
+					}
+				],
+				"name": "testAll",
+				"outputs": [
+					{
+						"internalType": "int256",
+						"name": "ln_taylor",
+						"type": "int256"
+					},
+					{
+						"internalType": "int256",
+						"name": "ln_binary",
+						"type": "int256"
+					},
+					{
+						"internalType": "int256",
+						"name": "ln_prb",
+						"type": "int256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"LogPlayground.sol": "LogPlayground"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"LogPlayground.sol": {
+			"keccak256": "0x89d370691d002087ed1bdf6f8f5294d2c4618b4fed3baff5a4020bbe8d91e7fe",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://dd16cfe4d8d598a9dd4252bea0846013eb673c700f75b3f1cad3efa79fb106d7",
+				"dweb:/ipfs/Qman6iHntk6U1xFuiCjauoHEs43gRU3qVDKiavmcs5A1KA"
+			]
+		}
+	},
+	"version": 1
+}
